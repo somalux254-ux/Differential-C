@@ -1,0 +1,27 @@
+# Differential C
+
+Personal folder archive.
+
+- [Differential C/A First Course in Differential Equations_.pdf](Differential%20C/A%20First%20Course%20in%20Differential%20Equations_.pdf)
+- [Differential C/Advanced Calculus_.pdf](Differential%20C/Advanced%20Calculus_.pdf)
+- [Differential C/Advanced Engineering Mathematics_.pdf](Differential%20C/Advanced%20Engineering%20Mathematics_.pdf)
+- [Differential C/Algebra, Topology, Differential Calculus and Optimization Theory for Computer Science and Machine Learning_.pdf](Differential%20C/Algebra%2C%20Topology%2C%20Differential%20Calculus%20and%20Optimization%20Theory%20for%20Computer%20Science%20and%20Machine%20Learning_.pdf)
+- [Differential C/Analysis II.pdf](Differential%20C/Analysis%20II.pdf)
+- [Differential C/Analysis, Calculus and Differential Equations_.pdf](Differential%20C/Analysis%2C%20Calculus%20and%20Differential%20Equations_.pdf)
+- [Differential C/Calculus and Differential Equations with MATLAB_.pdf](Differential%20C/Calculus%20and%20Differential%20Equations%20with%20MATLAB_.pdf)
+- [Differential C/Differential Equations Crash Course.pdf](Differential%20C/Differential%20Equations%20Crash%20Course.pdf)
+- [Differential C/Differential Geometry for Physicists and Mathematicians_.pdf](Differential%20C/Differential%20Geometry%20for%20Physicists%20and%20Mathematicians_.pdf)
+- [Differential C/Elementary Differential Equations and Boundary Value Problems_.pdf](Differential%20C/Elementary%20Differential%20Equations%20and%20Boundary%20Value%20Problems_.pdf)
+- [Differential C/Elementary Differential Geometry_.pdf](Differential%20C/Elementary%20Differential%20Geometry_.pdf)
+- [Differential C/Foundations of Differential Calculus_.pdf](Differential%20C/Foundations%20of%20Differential%20Calculus_.pdf)
+- [Differential C/Fractional Differential Equations_.pdf](Differential%20C/Fractional%20Differential%20Equations_.pdf)
+- [Differential C/Fundamentals of Calculus_.pdf](Differential%20C/Fundamentals%20of%20Calculus_.pdf)
+- [Differential C/Introduction to Differential Calculus_.pdf](Differential%20C/Introduction%20to%20Differential%20Calculus_.pdf)
+- [Differential C/Mathematical Analysis I (Differential Calculus) for Engineers and Beginning Mathematicians_.pdf](Differential%20C/Mathematical%20Analysis%20I%20(Differential%20Calculus)%20for%20Engineers%20and%20Beginning%20Mathematicians_.pdf)
+- [Differential C/Mathematical Problems in Image Processing_.pdf](Differential%20C/Mathematical%20Problems%20in%20Image%20Processing_.pdf)
+- [Differential C/Matrix Differential Calculus with Applications in Statistics and Econometrics_.pdf](Differential%20C/Matrix%20Differential%20Calculus%20with%20Applications%20in%20Statistics%20and%20Econometrics_.pdf)
+- [Differential C/Ordinary Differential Equations and Calculus of Variations_.pdf](Differential%20C/Ordinary%20Differential%20Equations%20and%20Calculus%20of%20Variations_.pdf)
+- [Differential C/Shapes and Geometrics_.pdf](Differential%20C/Shapes%20and%20Geometrics_.pdf)
+- [Differential C/Tensor Calculus for Engineers and Physicists_.pdf](Differential%20C/Tensor%20Calculus%20for%20Engineers%20and%20Physicists_.pdf)
+- [Differential C/Textbook of Differential Calculus_.pdf](Differential%20C/Textbook%20of%20Differential%20Calculus_.pdf)
+- [Differential C/What is Calculus__.pdf](Differential%20C/What%20is%20Calculus__.pdf)
